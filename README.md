@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @im-devendhar
-- 👀 I’m interested in AWS Cloud Computing 
-- 🌱 I’m currently learning AWS Cloud Concepts
+- 👋 Hi, I’m Devendhar
+- 👀 I’m interested in AWS/Azure DevOps 
+- 🌱 I’m currently learning DevOps Concepts
 - 💞️ I’m looking to collaborate on projects related to AWS
 - 📫 reach me at devendharyadav781@gmail.com
 
